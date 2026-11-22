@@ -1,0 +1,16 @@
+/* Myall Creek case: small additions to the shared case-app style. */
+.present-link{margin:.4rem 0 0}
+.present-link .btn{display:inline-block;text-decoration:none}
+.cold-q{margin:1.2rem 0;padding:.9rem 1rem;background:#fff8ea;border-left:5px solid #8b3a1e;border-radius:8px;font-size:1.1rem}
+ul.quotes{margin:.2rem 0 .8rem;padding-left:1.2rem}
+ul.quotes li{margin:.35rem 0;font-style:italic}
+fieldset.choices{border:0;margin:.6rem 0 1rem;padding:0;display:flex;flex-direction:column;gap:.5rem}
+label.choice{display:flex;gap:.6rem;align-items:flex-start;padding:.7rem .8rem;background:#fffaf2;border:1px solid #e3d2b4;border-radius:10px;cursor:pointer;line-height:1.45}
+label.choice input{margin-top:.25rem;width:1.2rem;height:1.2rem;flex:0 0 auto;accent-color:#8b3a1e}
+label.choice:has(input:checked){border-color:#8b3a1e;box-shadow:inset 4px 0 0 #8b3a1e;background:#fff}
+.visually-hidden{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+a.btn.big{display:inline-block;text-decoration:none}
+.witness figure img{background:#f7f0e3}
+.pt-lb-stage{width:min(92vw,1400px);max-height:86vh;background:#bfe0ea;border-radius:10px;overflow:hidden}
+.pt-lb-stage svg{width:100%;height:auto;max-height:86vh;display:block}
+.dt-zoom{border:0;background:none;padding:0;cursor:zoom-in;display:block;margin:0 auto}
