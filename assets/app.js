@@ -7,8 +7,7 @@
     notebook: document.getElementById('notebook'),
     case: document.getElementById('case'),
     finding: document.getElementById('finding'),
-    sleuth: document.getElementById('sleuth'),
-    deeptime: document.getElementById('deeptime')
+    sleuth: document.getElementById('sleuth')
   };
   var aliases = {
     diary: 'notebook',
@@ -23,8 +22,7 @@
     brief: 'case',
     casefile: 'finding',
     supersleuths: 'sleuth',
-    'super-sleuths': 'sleuth',
-    'deep-time': 'deeptime'
+    'super-sleuths': 'sleuth'
   };
 
   function show(name, focusTop) {
